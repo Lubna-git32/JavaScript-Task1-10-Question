@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Practice Questions</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #bebef5;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #0d0120;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    button {
+      padding: 15px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background: #044868;
+      color: white;
+      cursor: pointer;
+      
+    }
+
+  </style>
+</head>
+<body>
+  <h1>JavaScript Practice Questions</h1>
+  <p>Click a button to run the program!</p>
+  
+  <div class="container">
+    <button onclick="q1()">1. Sum of Two Numbers</button>
+    <button onclick="q2()">2. Sum of Three Numbers</button>
+    <button onclick="q3()">3. Sum with Alert</button>
+    <button onclick="q4()">4. Operations (+, -, *, /)</button>
+    <button onclick="q5()">5. Greet and Sum</button>
+    <button onclick="q6()">6. Convert to Integer & Sum</button>
+    <button onclick="q7()">7. Validate Numbers</button>
+    <button onclick="q8()">8. Add 10</button>
+    <button onclick="q9()">9. Even or Odd Sum</button>
+    <button onclick="q10()">10. Simple Calculator</button>
+  </div>
+
+    <script>
+    function q1() {
+      let num1 = prompt("Enter first number:");
+      let num2 = prompt("Enter second number:");
+      console.log("Sum:", Number(num1) + Number(num2));
+    }
+
+    function q2() {
+      let a = Number(prompt("Enter first number:"));
+      let b = Number(prompt("Enter second number:"));
+      let c = Number(prompt("Enter third number:"));
+      console.log("Sum:", a + b + c);
+    }
+
+    function q3() {
+      let x = Number(prompt("Enter first number:"));
+      let y = Number(prompt("Enter second number:"));
+      alert("Sum is " + (x + y));
+    }
+
+    function q4() {
+      let n1 = Number(prompt("Enter first number:"));
+      let n2 = Number(prompt("Enter second number:"));
+      console.log("Sum:", n1 + n2);
+      console.log("Difference:", n1 - n2);
+      console.log("Product:", n1 * n2);
+      console.log("Quotient:", n1 / n2);
+    }
+
+    function q5() {
+      let name = prompt("Enter your name:");
+      let numA = Number(prompt("Enter first number:"));
+      let numB = Number(prompt("Enter second number:"));
+      alert(`Hello ${name}, the sum of ${numA} and ${numB} is ${numA + numB}`);
+    }
+
+    function q6() {
+      let first = parseInt(prompt("Enter first number:"));
+      let second = parseInt(prompt("Enter second number:"));
+      console.log("Sum:", first + second);
+    }
+
+    function q7() {
+      let p = prompt("Enter first number:");
+      let q = prompt("Enter second number:");
+      if (!isNaN(p) && !isNaN(q)) {
+        console.log("Sum:", Number(p) + Number(q));
+      } else {
+        console.log("Error: Please enter valid numbers.");
+      }
+    }
+
+    function q8() {
+      let num = Number(prompt("Enter a number:"));
+      console.log("Result:", num + 10);
+    }
+
+    function q9() {
+      let s1 = Number(prompt("Enter first number:"));
+      let s2 = Number(prompt("Enter second number:"));
+      let totalSum = s1 + s2;
+      if (totalSum % 2 === 0) {
+        console.log(`The sum ${totalSum} is Even`);
+      } else {
+        console.log(`The sum ${totalSum} is Odd`);
+      }
+    }
+
+    function q10() {
+      let number1 = Number(prompt("Enter first number:"));
+      let number2 = Number(prompt("Enter second number:"));
+      let operator = prompt("Enter operator (+, -, *, /):");
+      let result;
+
+      if (operator === "+") result = number1 + number2;
+      else if (operator === "-") result = number1 - number2;
+      else if (operator === "*") result = number1 * number2;
+      else if (operator === "/") result = number1 / number2;
+      else result = "Invalid operator";
+
+      console.log("Result:", result);
+    }
+  </script>
+</body>
+</html>
